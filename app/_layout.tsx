@@ -5,6 +5,7 @@ import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import 'react-native-reanimated';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import "./global.css";
 
 import { useColorScheme } from '@/hooks/useColorScheme';
@@ -21,7 +22,9 @@ export default function RootLayout() {
   }
 
   return (
+     <GestureHandlerRootView>
     <ClerkProvider tokenCache={tokenCache}>
+
       <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
         <Stack>
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
@@ -31,5 +34,6 @@ export default function RootLayout() {
         <StatusBar style="auto" />
       </ThemeProvider>
     </ClerkProvider>
+    </GestureHandlerRootView>
   );
 }

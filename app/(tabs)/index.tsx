@@ -100,6 +100,21 @@ export default function Page() {
                 <Muted className="text-sm">Track goals</Muted>
               </CardContent>
             </Card>
+
+            {/* Action Card 5 - Video Call */}
+            <Link href="/(tabs)/video" asChild>
+              <TouchableOpacity>
+                <Card className="w-[48%] mb-4 shadow-sm">
+                  <CardContent className="p-4">
+                    <View className="w-12 h-12 bg-red-100 dark:bg-red-900/30 rounded-full items-center justify-center mb-3">
+                      <Text className="text-red-600 dark:text-red-400 text-xl">📹</Text>
+                    </View>
+                    <Text className="font-semibold mb-1">Video Call</Text>
+                    <Muted className="text-sm">Connect with others</Muted>
+                  </CardContent>
+                </Card>
+              </TouchableOpacity>
+            </Link>
           </View>
         </View>
 
