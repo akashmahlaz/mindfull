@@ -1,16 +1,12 @@
-import React from 'react';
-import { View, Text, TouchableOpacity, Alert } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
-import {
-  StreamVideo,
-  StreamVideoClient,
-  StreamCall,
-  CallContent,
-  useStreamVideoClient,
-} from '@stream-io/video-react-native-sdk';
 import { Card, CardContent } from '@/components/ui/card';
 import { H1, H2, P } from '@/components/ui/typography';
+import {
+    useStreamVideoClient
+} from '@stream-io/video-react-native-sdk';
 import { useRouter } from 'expo-router';
+import React from 'react';
+import { Alert, Text, TouchableOpacity, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 interface VideoCallScreenProps {
   callId?: string;
